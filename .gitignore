@@ -40,3 +40,6 @@ dist/
 # Generated source-code #
 src/**/*.js.map
 coverage/
+# Local env files: copy .env.example to .env.local
+.env.local
+.env.local.*
